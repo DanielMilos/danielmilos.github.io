@@ -81,7 +81,6 @@ button:active,
   padding: 10px;
 }
 
-/* Content blocks: borders, radius, shadows */
 .about .content {
   padding: 30px;
   border: 2px solid #ffb703;
@@ -111,7 +110,6 @@ button:active,
   color: #000000;
 }
 
-/* Navigation bar */
 .header {
   background-color: rgba(26, 26, 26, 0.95);
   border-bottom: 2px solid #ffb703;
@@ -119,7 +117,6 @@ button:active,
   padding: 20px 0;
 }
 
-/* Complementary task */
 .services ul {
   list-style: none;
 }
@@ -134,7 +131,6 @@ button:active,
   color: #cccccc;
 }
 
-/* Ordered list: custom numbers with a counter */
 .services ol {
   list-style: none;
   counter-reset: stage;
@@ -169,10 +165,6 @@ button:active,
 }
 
 /* Lab 10 */
-
-.skill-progress {
-  padding: 130px 0 90px;
-}
 
 .skill-progress h2 {
   margin-bottom: 30px;
@@ -259,4 +251,18 @@ button:active,
   margin: 0;
   font-size: 0.95rem;
   line-height: 1.4;
+}
+
+/* Additional Task */
+
+.services {
+  background: linear-gradient(135deg, #1a1a1a, #3d2400, #2b1a40, #1a1a1a);
+  background-size: 400% 400%;
+  animation: gradient-move 10s ease infinite;
+}
+
+@keyframes gradient-move {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
