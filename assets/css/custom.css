@@ -266,3 +266,51 @@ button:active,
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
 }
+
+.shapes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  height: 120px;
+  margin-top: 40px;
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ffb703;
+  animation: float 3s ease-in-out infinite;
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  background: #ffb703;
+  animation: spin 4s linear infinite;
+}
+
+.triangle {
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 52px solid #ffb703;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-25px); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+}
