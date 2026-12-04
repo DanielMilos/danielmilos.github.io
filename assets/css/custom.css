@@ -314,3 +314,43 @@ button:active,
   0%, 100% { transform: scale(1); }
   50% { transform: scale(1.4); }
 }
+
+
+/* Laboratory work 11 Mandatory Task */
+
+.field-error {
+  color: #ff4d4d;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.contact .php-email-form input.invalid,
+.contact .php-email-form input.invalid:focus {
+  border-color: #ff4d4d;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#clear-btn {
+  margin-left: 10px;
+}
+
+#result,
+#average {
+  margin-top: 20px;
+  padding: 16px;
+  background: #1a1a1a;
+  border-left: 4px solid #ffb703;
+}
+
+#result p {
+  margin: 0;
+}
+
+#result:empty,
+#average:empty {
+  display: none;
+}
